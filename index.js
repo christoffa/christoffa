@@ -582,8 +582,9 @@ app.get("/", (req, res) => {
 
 
 
-app.get('/baha', (req, res) => {
+app.get('/BAHA_User_Group_2026.html', (req, res) => {
 
+ res.sendFile(path.join(process.cwd(), "public", "BAHA_User_Group_2026.html"));
 
     //res.sendFile(path.join(__dirname, 'public', 'BAHA_User_Group_2026.html'));
 });
